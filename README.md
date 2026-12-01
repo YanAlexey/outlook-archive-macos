@@ -1,6 +1,6 @@
 # Outlook Archive Global
 
-English-language edition of Outlook Archive for macOS, with a blue–teal theme. It works with **classic Microsoft Outlook for Mac**, on **Apple Silicon** and **macOS 15 or later**. It does not support new Outlook, Intel Macs, or Windows. The structured mode needs a working default Exchange account in classic Outlook.
+Outlook Archive for macOS, with a blue–teal theme. It works with **classic Microsoft Outlook for Mac**, on **Apple Silicon** and **macOS 15 or later**. It does not support new Outlook, Intel Macs, or Windows. The structured mode needs a working default Exchange account in classic Outlook.
 
 ## Getting started
 
