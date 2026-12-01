@@ -4,7 +4,7 @@ English-language edition of Outlook Archive for macOS, with a blue–teal theme.
 
 ## Getting started
 
-1. Unzip `Outlook Archive Global 2.21.zip` and open `Outlook Archive Global.app` from Finder. No Python, .NET, or separate converter is required.
+1. Download `Outlook-Archive-Global.zip` from [GitHub Releases](https://github.com/YanAlexey/outlook-archive-macos/releases/latest), unzip it, and open `Outlook Archive Global.app` from Finder. No Python, .NET, or separate converter is required.
 2. Open classic Outlook and allow the app to control Microsoft Outlook if macOS asks. If permission was denied, check **System Settings → Privacy & Security → Automation**.
 3. Choose a mode, review the preview, and start with a one-message transfer. Verify that the message and its attachments open from **On My Computer**.
 
@@ -32,7 +32,7 @@ From this directory, use macOS developer tools with Swift and the AppleScript di
 mkdir -p release
 bash build-outlook-archive.sh "release/Outlook Archive Global.app"
 ditto -c -k --sequesterRsrc --keepParent "release/Outlook Archive Global.app" \
-  "release/Outlook Archive Global 2.21.zip"
+  "release/Outlook-Archive-Global.zip"
 codesign --verify --deep --strict "release/Outlook Archive Global.app"
 ```
 
